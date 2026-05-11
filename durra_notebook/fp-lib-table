@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Library") (type "KiCad") (uri "/Users/meshalalhazmi/Documents/projects/iot/durra_notebook/footprints and models/Library.pretty") (options "") (descr ""))
+)
