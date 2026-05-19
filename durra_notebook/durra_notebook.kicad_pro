@@ -812,7 +812,7 @@
         "uuid": "a5f4bb03-f6c8-4eb5-8889-cf36819e7fdc"
       }
     ],
-    "used_designators": "",
+    "used_designators": "J3,L3,Q1,D3,#PWR15-16,#PWR24,#PWR31-45,C7,C15-23,TP1-9,U3-4,U7-9,R5-8,R15-18,JP2",
     "variants": []
   },
   "sheets": [
